@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neuro-symbolic-forecast"
+version = "0.1.0"
+description = "Neuro-symbolic approach for time series forecasting with VQ-VAE, decision trees, and residual models"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+    "torch",
+    "joblib",
+    "seaborn"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

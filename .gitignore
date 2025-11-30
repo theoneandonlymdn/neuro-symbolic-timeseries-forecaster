@@ -1,0 +1,82 @@
+# ------------------------------------------------------------
+# Python cache / compiled files
+# ------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# Byte-compiled / optimized / compiled Python
+*.pkl
+*.pickle
+
+# ------------------------------------------------------------
+# Jupyter Notebooks
+# ------------------------------------------------------------
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# ------------------------------------------------------------
+# Environments
+# ------------------------------------------------------------
+venv/
+.env/
+.venv/
+env/
+ENV/
+
+# Local conda environment directories (rare but safe)
+condaenv.*
+
+# ------------------------------------------------------------
+# Build / packaging artifacts
+# ------------------------------------------------------------
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+pip-wheel-metadata/
+*.manifest
+*.spec                # for pyinstaller/freeze tools
+
+# ------------------------------------------------------------
+# Logs and diagnostics
+# ------------------------------------------------------------
+logs/
+*.log
+*.out
+*.err
+
+# ------------------------------------------------------------
+# Editor / IDE files
+# ------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
+# ------------------------------------------------------------
+# Data & ML artifacts (customize as needed)
+# ------------------------------------------------------------
+# Raw data
+datasets/
+
+# Model and notebook outputs
+artifacts/
+experiments/
+checkpoints/
+
+
+# ------------------------------------------------------------
+# Cache and temporary files
+# ------------------------------------------------------------
+.cache/
+*.tmp
+*.temp
+tmp/
+temp/
