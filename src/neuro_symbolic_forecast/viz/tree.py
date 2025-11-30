@@ -1,4 +1,3 @@
-# src/visualize/tree.py
 import matplotlib.pyplot as plt
 from sklearn import tree as sktree
 
